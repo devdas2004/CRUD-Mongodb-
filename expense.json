@@ -1,0 +1,66 @@
+[
+  {
+    "title": "Groceries",
+    "amount": 2500,
+    "category": "Food",
+    "date": "2026-04-01",
+    "paymentMethod": "UPI",
+    "notes": "Bought vegetables and fruits"
+  },
+  {
+    "title": "Petrol",
+    "amount": 1500,
+    "category": "Transport",
+    "date": "2026-04-02",
+    "paymentMethod": "Cash",
+    "notes": "Fuel for bike"
+  },
+  {
+    "title": "Netflix Subscription",
+    "amount": 649,
+    "category": "Entertainment",
+    "date": "2026-04-03",
+    "paymentMethod": "Card",
+    "notes": "Monthly subscription"
+  },
+  {
+    "title": "Dinner",
+    "amount": 1200,
+    "category": "Food",
+    "date": "2026-04-04",
+    "paymentMethod": "UPI",
+    "notes": "Dinner with friends"
+  },
+  {
+    "title": "Electricity Bill",
+    "amount": 3200,
+    "category": "Utilities",
+    "date": "2026-04-05",
+    "paymentMethod": "Net Banking",
+    "notes": "Monthly EB bill"
+  },
+  {
+    "title": "Internet Bill",
+    "amount": 999,
+    "category": "Utilities",
+    "date": "2026-04-05",
+    "paymentMethod": "UPI",
+    "notes": "WiFi recharge"
+  },
+  {
+    "title": "Gym Membership",
+    "amount": 2000,
+    "category": "Health",
+    "date": "2026-04-06",
+    "paymentMethod": "Card",
+    "notes": "Monthly fitness plan"
+  },
+  {
+    "title": "Shopping",
+    "amount": 4500,
+    "category": "Lifestyle",
+    "date": "2026-04-06",
+    "paymentMethod": "UPI",
+    "notes": "Clothes shopping"
+  }
+]
